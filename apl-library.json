@@ -1,18 +1,19 @@
 {
-  "name": "pdm",
-  "version": "1.0.0",
-  "title": "مكتبة pdm للغة APL",
-  "description": "مدير حزم حديث. كلمات عربية للغة APL تلف حزمة pdm.",
-  "entry": "pdm_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pdm"
-  ],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pdm"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pdm"
+ "name": "pdm",
+ "version": "1.0.0",
+ "title": "مكتبة pdm للغة APL",
+ "description": "مدير حزم حديث. كلمات عربية للغة APL تلف حزمة pdm.",
+ "entry": "pdm_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pdm"
+ ],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pdm"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pdm",
+ "package": "pdm"
 }
